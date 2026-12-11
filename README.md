@@ -1,5 +1,5 @@
 <h1 align="center">BLINDSIGHT</h1>
-
+<p align="center">This is the original hackathon prototype. The maintained version is https://github.com/ssudhiravinesh/blindsight</p>
 <p align="center">
   <strong>Your Legal Firewall — Because nobody reads the fine print.</strong>
 </p>
